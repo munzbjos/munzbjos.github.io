@@ -1,6 +1,6 @@
 import { readdir, readFile, mkdir, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
-import { load } from 'cheerio';
+import { JSDOM } from 'jsdom';
 
 async function htmlFiles(dir) {
   const entries = await readdir(dir, {withFileTypes:true});
@@ -8,9 +8,9 @@ async function htmlFiles(dir) {
 }
 const urls = new Set();
 for (const file of await htmlFiles('dist')) {
-  const $ = load(await readFile(file, 'utf8'));
-  $('a[href^="https://"]').each((_, el) => urls.add($(el).attr('href')));
-  $('iframe[src^="https://"]').each((_, el) => urls.add($(el).attr('src')));
+  const { document } = new JSDOM(await readFile(file, 'utf8')).window;
+  for (const link of document.querySelectorAll('a[href^="https://"]')) urls.add(link.getAttribute('href'));
+  for (const frame of document.querySelectorAll('iframe[src^="https://"]')) urls.add(frame.getAttribute('src'));
 }
 // The Sketchfab embed is intentionally inserted only after user activation.
 urls.add('https://sketchfab.com/models/191490ecadc94a66aa4afa840d8d96b0/embed');
