@@ -125,7 +125,10 @@ test('homepage retains projects but removes counts, eyebrow and About teaser', a
   await page.goto('/');
   await expect(page.locator('main > section')).toHaveCount(3);
   await expect(page.locator('#selected-work [data-project]')).toHaveCount(3);
-  await expect(page.locator('section[aria-labelledby="research-heading"] [data-project]')).toHaveCount(3);
+  const selectedResearch = page.locator('section[aria-labelledby="research-heading"] [data-project]');
+  await expect(selectedResearch).toHaveCount(2);
+  await expect(selectedResearch.nth(0)).toHaveAttribute('data-project', 'bivariate-joyplot');
+  await expect(selectedResearch.nth(1)).toHaveAttribute('data-project', 'beyond-the-horizon');
   await expect(page.getByRole('heading', {name:'Selected Work',exact:true})).toBeVisible();
   await expect(page.getByRole('heading', {name:'Selected Research',exact:true})).toBeVisible();
   await expect(page.getByRole('link', {name:'All work ↗',exact:true})).toBeVisible();

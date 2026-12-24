@@ -12,7 +12,9 @@ The owner-confirmed Vltava / Railways StoryMap correction is reflected in the ca
 
 ## Local build and preview
 
-Node **22.12+** (tested with 22.23.1); npm lockfile committed.
+Use Node **22.23.4 or newer in the 22.x series** to match GitHub Actions. Local validation used Node 22.24.0 and npm 10.9.11. See `package.json` for other supported Node versions.
+
+The build and link checks use jsdom to read generated files without executing page scripts. The npm overrides apply only to SVGO 4.1.0, whose default selector dependencies pull in outdated versions of css-what and domutils. Recheck these overrides when updating SVGO. Remove them when its own dependency ranges allow patched versions, then run `npm ci`, `npm audit`, `npm run validate` and `npm run test:browser`.
 
 ```sh
 npm ci
