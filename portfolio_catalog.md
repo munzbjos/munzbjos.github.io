@@ -197,6 +197,8 @@ My role focuses on the cartographic and geospatial dimension of the project, inc
 ### Publications
 - Chodějovská, E., & Münzberger, J. (2026). *Heading to Italy in the Early Modern Period. Francesco Scoto’s Early Modern Italian Travel Manuals Geodataset (1650–1700).* Journal of Open Humanities Data, 12(1), 107.
   DOI: https://doi.org/10.5334/johd.594
+- Münzberger, J., & Chodějovská, E. (2026). *Matching page to path: mapping grand tours of Central European elites (1600–1750)*. Journal of Maps, 22(1), 2774236.
+  DOI: https://www.tandfonline.com/doi/full/10.1080/17445647.2026.2774236
 
 ### Interactive outputs
 - *Reconstructing a Grand Tour: The Eggenberg Brothers’ Journey*
@@ -212,7 +214,6 @@ My role focuses on the cartographic and geospatial dimension of the project, inc
 - Treat Beyond the Horizon as the umbrella project for related publications, datasets, maps and interactive outputs.
 - Do not create separate portfolio entries for the Scoto study or *Matching Page to Path*.
 - The Eggenberg Brothers StoryMap should be presented as one of the principal visual/interactive outputs.
-- Add the forthcoming Journal of Maps article once its publication status and bibliographic details are stable.
 - Prefer a strong cartographic or StoryMap-derived image for the research tile rather than a generic project logo.
 
 ---

@@ -212,6 +212,11 @@ export const projects: Project[] = [
         "title": "Heading to Italy in the Early Modern Period. Francesco Scoto’s Early Modern Italian Travel Manuals Geodataset (1650–1700).",
         "citation": "Chodějovská, E., & Münzberger, J. (2026). Heading to Italy in the Early Modern Period. Francesco Scoto’s Early Modern Italian Travel Manuals Geodataset (1650–1700). Journal of Open Humanities Data, 12(1), 107.",
         "url": "https://doi.org/10.5334/johd.594"
+      },
+      {
+        "title": "Matching page to path: mapping grand tours of Central European elites (1600–1750)",
+        "citation": "Münzberger, J., & Chodějovská, E. (2026). Matching page to path: mapping grand tours of Central European elites (1600–1750). Journal of Maps, 22(1), 2774236.",
+        "url": "https://www.tandfonline.com/doi/full/10.1080/17445647.2026.2774236"
       }
     ],
     "interactiveOutputs": [
@@ -224,9 +229,7 @@ export const projects: Project[] = [
     "projectWebsites": [],
     "awards": [],
     "dataCredits": [],
-    "tbd": [
-      "Forthcoming Journal of Maps article: publication status and bibliographic details"
-    ],
+    "tbd": [],
     "detailSubtitle": "Travel networks / Digital Humanities / HGIS",
     "hideFunding": true,
     "hideCredits": true
